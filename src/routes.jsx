@@ -4,7 +4,7 @@ import {Home, Login, Profile, SignUp, User, } from "./components/pages";
 
 export const routes = createBrowserRouter([
     {
-        path: 'home',
+        path: '/',
         element: <Home/>
     },
     {
